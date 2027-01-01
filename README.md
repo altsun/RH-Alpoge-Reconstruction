@@ -6,6 +6,16 @@ This repository has two aims. The first is a human-readable proof of the Riemann
 
 Given how quickly this has all developed and how I am not a number theorist, I cannot guarantee that everything in this repository is correct. All priority of the results belongs to Levent and Claude. I have learned a lot during this process and continue to do so.
 
+## A proposed proof: *A Generalized Stepanov Method for the Riemann Hypothesis*
+
+**31 December 2026.** I propose a proof of the Riemann hypothesis in a new 239-page manuscript. Following Alpöge and Sernau, I use an arithmetic analogue of Stepanov's method to deduce the hypothesis from four theorems on theta lifts.
+
+I will certify the manuscript in Lean and read it line by line before I submit it for publication. Until then, please read it as a proposed proof. I welcome corrections and questions on the [issue tracker](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/new).
+
+[Read the manuscript](Generalized_Stepanov_Method/Generalized_Stepanov_Method.pdf) · [LaTeX source](Generalized_Stepanov_Method/Generalized_Stepanov_Method.tex)
+
+Happy New Year!
+
 ## A complete natural-language proof: *Theta lifts, automorphic covolumes and the Riemann hypothesis*
 
 **20 December 2026.** From today this repository contains a complete natural-language proof of the Riemann hypothesis along Alpöge's route. The 730-page manuscript in [`Unified_Manuscript/`](Unified_Manuscript/) writes out every step of the argument as conventional mathematics, from the positive-definite prime criterion of Section 2 to the covolume comparison of Section 25. It has no landmines. Section 25 cites, for each hypothesis of the final arithmetic comparison, the result of the manuscript that proves it.
@@ -60,6 +70,7 @@ I began at the Lean declaration `riemannHypothesis` and worked backwards through
 
 | Material | Where to find it |
 | --- | --- |
+| Proposed proof by a generalized Stepanov method (239 pages, 31 December 2026) | [PDF](Generalized_Stepanov_Method/Generalized_Stepanov_Method.pdf) · [LaTeX](Generalized_Stepanov_Method/Generalized_Stepanov_Method.tex) |
 | Complete natural-language proof (730 pages, 20 December 2026) | [PDF](Unified_Manuscript/RH_Unified_Manuscript.pdf) · [LaTeX](Unified_Manuscript/source/main.tex) |
 | Human-readable proof (79 pages) | [PDF](JustRH/main.pdf) · [LaTeX](JustRH/main.tex) · [BibTeX](JustRH/references.bib) |
 | Lean certification of the human-readable proof | [JustRH-Lean](https://github.com/jimjamzola/JustRH-Lean) |
