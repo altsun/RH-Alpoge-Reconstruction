@@ -12,7 +12,7 @@ Given how quickly this has all developed and how I am not a number theorist, I c
 
 I will certify the manuscript in Lean and read it line by line before I submit it for publication. Until then, please read it as a proposed proof. I welcome corrections and questions on the [issue tracker](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/new).
 
-[Read the manuscript](Generalized_Stepanov_Method/Generalized_Stepanov_Method.pdf) · [LaTeX source](Generalized_Stepanov_Method/Generalized_Stepanov_Method.tex) · [Proof tree](Generalized_Stepanov_Method/RH239_Proof_Uses_Dark.png) · [Proof tree of the 17 million lines](Generalized_Stepanov_Method/RH_Proof_Fibers_Dark.png)
+[Read the manuscript](Generalized_Stepanov_Method/Generalized_Stepanov_Method.pdf) · [LaTeX source](Generalized_Stepanov_Method/Generalized_Stepanov_Method.tex) · [Proof tree](Generalized_Stepanov_Method/RH239_Luminous_Dark.png) · [Proof tree of the 17 million lines](Generalized_Stepanov_Method/RH_Proof_Fibers_Dark.png)
 
 And a more compact version.
 
