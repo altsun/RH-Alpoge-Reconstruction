@@ -156,7 +156,7 @@ Suppose $\zeta(\rho)=0$ with $1/2<\beta<\Re\rho<1$. By Equation~\eqref{eq:mellin
 
 To prove the bound we compare the sums at $x$ and $x_1$, choosing $\log x_1\sim x^{\varepsilon/6}$ to use Lemma~\ref{lem:center}. By summing over residue classes in Section~\ref{sec:data} we express the difference in terms of $\Rrem$ as in Equation~\eqref{eq:Ridentity}. Since $\sqrt x\le m<2\sqrt x$, it suffices by Theorem~\ref{thm:arithmetic} to bound $m\Rrem$ by a constant times $E_x=faL^4$.
 
-Assuming Theorems~\ref{thm:A}--\ref{thm:D} for a common datum, we estimate $m\Rrem$ using a basis of the $D$-dimensional space $V$ in Theorem~\ref{thm:A}. We take $D-s_U$ independent translates of the vectors in Theorem~\ref{thm:B}, with $s_U=o(D)$, and denote their span by $U$. We complete the basis by lifting the basis of $V/U$ from Theorem~\ref{thm:C} and may vary the lifts by elements of $U$ without changing the exterior product.
+Following Alp\"oge~\cite{Alpoge} and Sernau~\cite{Sernau}, we take a chain of $m$ theta lifts. We prove Theorems~\ref{thm:A}--\ref{thm:D} for a common datum and estimate $m\Rrem$ using a basis of the $D$-dimensional space $V$ of Theorem~\ref{thm:A}. We take $D-s_U$ independent translates of the vectors in Theorem~\ref{thm:B}, with $s_U=o(D)$, and denote their span by $U$. We complete the basis by lifting the basis of $V/U$ from Theorem~\ref{thm:C} and may vary the lifts by elements of $U$ without changing the exterior product.
 For each translate we bound the logarithm of the squared norm by $\Mmain-m\Rrem+E_x$. In the product formula of Section~\ref{sec:final} we therefore combine $(D-s_U)\Mmain$ with $-D\Mmain$ from Theorem~\ref{thm:D} to obtain
 \[
  (D-s_U)m\Rrem\ \le\ (2D-s_U)E_x-s_U\Mmain+o(DE_x).
@@ -1084,18 +1084,17 @@ Since $c\sigma c$ is also an automorphism of $\C$, we can bound the factors for 
 If $P(1)$ were transcendental, we could extend the isomorphism $\Q(P(1))\to\Q(NP(1))$ taking $P(1)$ to $NP(1)$ to an automorphism $\sigma_N$ of $\C$ for each integer $N\ge1$. Inequality~\eqref{eq:arch} bounds $|\sigma_NP(1)|$ independently of $N$, contradicting $P(1)>0$. Thus $P(1)\in\Qbar^\times$.
 \end{proof}
 
-\section{The signed determinant and the conditional deduction}\label{sec:final}
+\section{The signed determinant and the Riemann hypothesis}\label{sec:final}
 In the product formula for $H_0P(1)$ we use Equation~\eqref{eq:exactratio} to choose the label separately at each finite place. At infinity the Bessel norm estimate contributes $(D-s_U)\Mmain$, and over all places the signed certificate contributes $-D\Mmain$. Since $\Mmain\ge0$ by Lemma~\ref{lem:cancel}, the remaining term $-s_U\Mmain$ is nonpositive.
 
-\begin{theorem}[Conditional determinant estimate]\label{thm:estimate}
-Assume Theorems~\ref{thm:A}--\ref{thm:D} for the same datum.
-For each $d\in\Dzero$ and $0<\varepsilon<1/100$, the arithmetic datum satisfies
+\begin{theorem}[Determinant estimate]\label{thm:estimate}
+For each fixed $d\in\Dzero$ and $0<\varepsilon<1/100$, the arithmetic datum of Section~\ref{sec:data} satisfies
 \[
  m\Rrem\le (2+o(1))faL^4\qquad(x\to\infty).
 \]
 \end{theorem}
 \begin{proof}
-By Lemma~\ref{lem:arch}, $H_0P(1)\in\Qbar^\times$, so $K_{\mathrm{coef}}=\Q(H_0P(1))$ is a number field. For each finite place $v$ of $K_{\mathrm{coef}}$ above $\ell$ we extend an embedding inducing $v$ to a coefficient orientation $\iota_v:\C\to\C_\ell$. We take the regular label $\xi_{\iota_v}$ of Theorem~\ref{thm:D}, which satisfies both bounds in Inequality~\eqref{eq:cert}. Using Equation~\eqref{eq:exactratio} and Inequalities~\eqref{eq:cert} and~\eqref{eq:finite}, we obtain
+We use the realization, Bessel system and quotient frame of Theorems~\ref{thm:A}--\ref{thm:C}. Theorem~\ref{d02:dar:final} gives the signed certificate of Theorem~\ref{thm:D} for these same choices. By Lemma~\ref{lem:arch}, $H_0P(1)\in\Qbar^\times$, so $K_{\mathrm{coef}}=\Q(H_0P(1))$ is a number field. For each finite place $v$ of $K_{\mathrm{coef}}$ above $\ell$ we extend an embedding inducing $v$ to a coefficient orientation $\iota_v:\C\to\C_\ell$. We take the regular label $\xi_{\iota_v}$ of Theorem~\ref{thm:D}, which satisfies both bounds in Inequality~\eqref{eq:cert}. Using Equation~\eqref{eq:exactratio} and Inequalities~\eqref{eq:cert} and~\eqref{eq:finite}, we obtain
 \begin{align}
  |H_0P(1)|_v
  &=\left|H_0Y_{\xi_{\iota_v}}^{\mathrm{mix}}P(\xi_{\iota_v})\right|_{\iota_v}\notag\\
@@ -1133,12 +1132,11 @@ Since $\Mmain\ge0$ by Lemma~\ref{lem:cancel}, Inequality~\eqref{eq:mainbound} re
 Dividing by $D-s_U\sim D$, we obtain $m\Rrem\le(2+o(1))E_x$.
 \end{proof}
 
-\begin{corollary}[Conditional Riemann hypothesis]\label{cor:rh}
-Suppose Theorems~\ref{thm:A}--\ref{thm:D} hold together for each fixed $d\in\Dzero$ and $0<\varepsilon<1/100$ and all sufficiently large $x$.
-Then every nontrivial zero of $\zeta(s)$ has real part $1/2$.
-\end{corollary}
+\begin{theorem}[Riemann hypothesis]\label{thm:rh}
+Every zero $\rho$ of $\zeta(s)$ with $0<\Re\rho<1$ satisfies $\Re\rho=1/2$.
+\end{theorem}
 \begin{proof}
-By Theorem~\ref{thm:estimate}, $m\Rrem\le 3faL^4$ for every sufficiently large $x$, with $d,\varepsilon$ fixed. We can therefore apply Theorem~\ref{thm:arithmetic} to prove the Riemann hypothesis.
+Fix $d\in\Dzero$ and $0<\varepsilon<1/100$. For every sufficiently large integer $x$, Section~\ref{sec:data} gives an arithmetic datum for which Theorem~\ref{thm:estimate} yields $m\Rrem\le 3faL^4$. Theorem~\ref{thm:arithmetic} now applies with $C_{d,\varepsilon}=3$.
 \end{proof}
 \endgroup
 
@@ -2494,7 +2492,7 @@ Here $\epsilon_{j+1}=j\bmod2$, and Lemma~\ref{lem:match} gives the last bound. W
 \]
 Reversing the signs of the negative centred entries and inserting $t$ positive coordinates gives target signature $(R+t,S)$.
 
-For the invariants of \cite[\S6.1 and Thm.~6.1(i)]{IchinoReal}, the odd rank difference gives $k_0=-1$. Every positive candidate for $k_\pi$ would require a zero centred entry. Equation~\eqref{eq:firstocc-centres} therefore gives
+In Atobe's criterion~\cite{Atobe}, as corrected by Ichino~\cite[\S6.1, Thm.~6.1(i)]{IchinoReal}, odd parity gives $k_0=-1$. Since $k_\pi>0$ requires a zero centred entry, Equation~\eqref{eq:firstocc-centres} gives
 \[
  k_\pi=-1,\qquad (r_\pi,s_\pi)=(R,S),\qquad u=(t-1)/2.
 \]
@@ -2509,7 +2507,7 @@ The reduced signed set $X_\pi^{(\infty)}$ is a subset of the initial signed set 
 \end{equation}
 The criterion gives nonvanishing at signature $(R+2u+1+l,S+l)$ for $l=0$ and vanishing for $l<0$ whenever both signature entries are nonnegative. This proves first occurrence in the target Witt tower.
 
-The regularity bound in Equation~\eqref{eq:firstocc-centres} and the signature relations $R+t\ge P^++Q^-$, $S=P^-+Q^+$ meet \cite[Lem.~8.2]{IchinoReal}. Its regular lifting calculation retains the centred entries and inserts
+The regularity bound in Equation~\eqref{eq:firstocc-centres} and the signature relations $R+t\ge P^++Q^-$, $S=P^-+Q^+$ meet \cite[Lem.~8.2]{IchinoReal}. The regular lifting calculation of Li~\cite{LiReal} retains the centred entries and inserts
 \[
  (t-1)/2,(t-3)/2,\ldots,(1-t)/2
 \]
@@ -2534,7 +2532,7 @@ A smaller global target in the same Witt tower has signature $(R+t-a,S-a)$ for $
  \int|\theta(g,h)z(g)|\,dg
  \le C_hC_N\int\operatorname{ht}(g)^{B-N}\,dg<\infty
 \]
-for $N$ sufficiently large. This is absolute convergence of the ordinary integral. Local Howe correspondence then gives the real representation of every nonzero output.
+for large $N$, so the integral converges absolutely. Local Howe correspondence identifies the real representation of each nonzero lift. For cohomological nonvanishing, see Li~\cite{LiNonvanishing}.
 \begin{lemma}[Convergent range at every edge]\label{lem:allrange}
 The target of $a_{0,j}$ lies in the convergent Siegel--Weil range for the doubling of its source, for every $j$.
 \end{lemma}
@@ -2547,7 +2545,7 @@ With source rank $a=n_j$ and target rank $b=n_j+t$,
 \begin{equation}\label{eq:all-edge-convergence}
  b-d_j\ge a+5r-r=a+4r>a.
 \end{equation}
-In \cite[Thm.~2]{YamanaSW} the doubled skew-Hermitian rank is $2a$, the Hermitian rank is $b$, and the Witt index is $d_j$. Inequality~\eqref{eq:all-edge-convergence} is exactly its convergent-range hypothesis.
+With doubled skew-Hermitian rank $2a$, Hermitian rank $b$ and Witt index $d_j$, Inequality~\eqref{eq:all-edge-convergence} gives Yamana's convergence condition~\cite[Thm.~2]{YamanaSW}. See also Ichino~\cite{Ichino}.
 \end{proof}
 
 \begin{lemma}\label{lem:hecke-at-one}
@@ -9192,7 +9190,7 @@ Since $|m_h|=1$, the strict inequality implies $\ker S=0$. The nilpotence $S^k=0
 \[
  R(e)y_{N_A}(x)=\int_{[N_A]}R(e)y(nx)\,dn=y_{N_A}(x).
 \]
-Thus $y_{N_A}=0$ for every rational isotropic radical, proving cuspidality.
+Thus $y_{N_A}=0$ for each rational isotropic radical, proving cuspidality. Compare Wallach~\cite[Thm.~4.3]{Wallach}.
 
 For rapid decay we denote by $\lambda$ the first minimum of the pointed unimodular Hermitian lattice, measured by the maximum over the CM type. Minkowski reduction gives $E$-independent vectors of lengths $a_0=\lambda\le\cdots\le a_{n-1}$ with $\prod_i a_i\le C$. Nondegeneracy and an integral nonzero pairing with a shortest vector give $\lambda a_{n-1}\ge1$. It follows that
 \[
@@ -14988,8 +14986,10 @@ To sum the first bound we use $2\sum_\ell S_\ell\log\ell=F_0$. By Proposition~\r
 \end{align*}
 In the last estimate we used $r/k\to1$ and $N_{\rm reg}x_1=o(b)$. The joint relation lengths contribute $o(DfaL^3)$, and after division by $D$ the weighted sum of the remaining clearing terms grows at most polynomially.
 
-The local packets, projections and auxiliary tests leave the columns, the reference determinant and $H_0$ unchanged. Proposition~\ref{d02:dar:common} uses both coefficient orientations and both exponents of every turn, so one specialization at each place satisfies both bounds of Inequality~\eqref{eq:cert}, also for the empty quotient frame. This proves Theorem~\ref{thm:D} on the common datum of Theorem~\ref{thm:estimate}.
+The local packets, projections and auxiliary tests leave the columns, the reference determinant and $H_0$ unchanged. Proposition~\ref{d02:dar:common} uses both coefficient orientations and both exponents of every turn, so one specialization at each place satisfies both bounds of Inequality~\eqref{eq:cert}, also for the empty quotient frame. This proves Theorem~\ref{thm:D} for the same datum as Theorems~\ref{thm:A}--\ref{thm:C}.
 \end{proof}
+
+\noindent\textit{Conclusion.} Theorem~\ref{thm:estimate} now gives $m\Rrem\le 3faL^4$ for all sufficiently large $x$. By Theorem~\ref{thm:arithmetic}, every nontrivial zero of $\zeta(s)$ has real part $1/2$, as asserted in Theorem~\ref{thm:rh}.
 
 \endgroup
 \clearpage
@@ -15051,6 +15051,7 @@ Oxford Mathematical Monographs, Oxford University Press, Oxford, 1995.
 \href{https://math.uchicago.edu/~emerton/pdffiles/moduli.pdf}{Moduli stacks of \'etale $(\varphi,\Gamma)$-modules and the existence of crystalline lifts}.
 \bibitem[TL]{TLiu} T.~Liu.
 \href{https://www.math.purdue.edu/~tongliu/pub/INTEGRALMAIN.pdf}{On lattices in semi-stable representations}.
+\bibitem{Alpoge} L.~Alp\"oge, \emph{Announcement of a proof of the Riemann hypothesis with Claude}, 20 November 2026, \url{https://alpo.ge/remark.pdf}.
 \bibitem{Sernau} L.~Sernau, \emph{GRH for Dirichlet $L$-functions, in Lean 4}, \url{https://github.com/lsernau/grh-lean}.
 \bibitem{Mathieu1990}
 O. Mathieu, Filtrations of $G$-modules, \textit{Ann. Sci. \'Ecole Norm. Sup.} (4) \textbf{23} (1990), 625--644.
