@@ -14,9 +14,9 @@ I will certify the manuscript in Lean and read it line by line before I submit i
 
 [Read the manuscript](Generalized_Stepanov_Method/Generalized_Stepanov_Method.pdf) · [LaTeX source](Generalized_Stepanov_Method/Generalized_Stepanov_Method.tex)
 
-Here is a more compact version.
+And a more compact version.
 
-[Read the 99-page edition](Left_to_the_Reader/Left_to_the_Reader.pdf) · [LaTeX source](Left_to_the_Reader/Left_to_the_Reader.tex)
+[Read the compact edition](Left_to_the_Reader/Left_to_the_Reader.pdf) · [LaTeX source](Left_to_the_Reader/Left_to_the_Reader.tex)
 
 Happy New Year!
 
