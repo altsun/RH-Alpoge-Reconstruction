@@ -14,6 +14,10 @@ I will certify the manuscript in Lean and read it line by line before I submit i
 
 [Read the manuscript](Generalized_Stepanov_Method/Generalized_Stepanov_Method.pdf) · [LaTeX source](Generalized_Stepanov_Method/Generalized_Stepanov_Method.tex)
 
+Here is a more compact version.
+
+[Read the 99-page edition](Left_to_the_Reader/Left_to_the_Reader.pdf) · [LaTeX source](Left_to_the_Reader/Left_to_the_Reader.tex)
+
 Happy New Year!
 
 ## A complete natural-language proof: *Theta lifts, automorphic covolumes and the Riemann hypothesis*
@@ -71,6 +75,7 @@ I began at the Lean declaration `riemannHypothesis` and worked backwards through
 | Material | Where to find it |
 | --- | --- |
 | Proposed proof by a generalized Stepanov method (239 pages, 31 December 2026) | [PDF](Generalized_Stepanov_Method/Generalized_Stepanov_Method.pdf) · [LaTeX](Generalized_Stepanov_Method/Generalized_Stepanov_Method.tex) |
+| Compact version (99 pages, 31 December 2026) | [PDF](Left_to_the_Reader/Left_to_the_Reader.pdf) · [LaTeX](Left_to_the_Reader/Left_to_the_Reader.tex) |
 | Complete natural-language proof (730 pages, 20 December 2026) | [PDF](Unified_Manuscript/RH_Unified_Manuscript.pdf) · [LaTeX](Unified_Manuscript/source/main.tex) |
 | Human-readable proof (79 pages) | [PDF](JustRH/main.pdf) · [LaTeX](JustRH/main.tex) · [BibTeX](JustRH/references.bib) |
 | Lean certification of the human-readable proof | [JustRH-Lean](https://github.com/jimjamzola/JustRH-Lean) |
